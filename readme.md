@@ -153,7 +153,7 @@ Yes.
 - Bugfix in JSON_Validator for old $schema entries
 - update function 'rewrite_body_modify_content' for PHPStan
 - update PHPUnit-Tests
-- Test with WP 7.1.
+- Test with WP 7.2. No changes.
   
 ### 3.4.0
 

@@ -4,7 +4,7 @@ Contributors: martinvonberg
 Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CQA6XZ7LUMBJQ
 Tags: lightbox, gallery, fslightbox, Gutenberg, Video, Image, Youtube
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 3.5.0
 Requires PHP: 8.0
 License: GPLv2 or later
@@ -110,7 +110,7 @@ Upgrade to 2.1.0+ if you want support for Youtube Videos or want to have your se
 - Bugfix in JSON_Validator for old $schema entries
 - update function 'rewrite_body_modify_content' for PHPStan
 - update PHPUnit-Tests
-- Test with WP 7.1.
+- Test with WP 7.2. No changes.
 
 = 3.4.0 =
 - Update of fslightbox.js (basic, free version) to 3.7.5. and pro to 3.8.7.
